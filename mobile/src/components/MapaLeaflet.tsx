@@ -28,10 +28,9 @@ function htmlMapa(marcador: Coordenadas | undefined, interactivo: boolean) {
     <script>
       const map = L.map('map', { zoomControl: ${interactivo} })
         .setView([${centro.lat}, ${centro.lng}], ${marcador ? 15 : 13});
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19,
-        subdomains: 'abcd',
-        attribution: '&copy; OpenStreetMap &copy; CARTO'
+        attribution: '&copy; OpenStreetMap contributors'
       }).addTo(map);
       let marker = ${marcador ? `L.marker([${marcador.lat}, ${marcador.lng}]).addTo(map)` : 'null'};
       ${
@@ -62,8 +61,9 @@ function leerCoordenadas(data: unknown): Coordenadas | null {
 }
 
 /**
- * Mapa para elegir un punto: Leaflet con el estilo Voyager de CARTO sobre
- * datos de OpenStreetMap (gratis, sin clave). En el celu va en un
+ * Mapa para elegir un punto: Leaflet con los mapas de OpenStreetMap (gratis,
+ * sin clave; CARTO pasó a pedir una). OpenStreetMap exige saber de qué sitio
+ * viene el pedido, por eso el WebView usa la dirección de la app como base. En el celu va en un
  * WebView; en web, donde react-native-webview no funciona, en un iframe que
  * avisa con postMessage. Con `onTocar` el usuario puede marcar un punto.
  */
@@ -109,7 +109,7 @@ export function MapaLeaflet({
   return (
     <WebView
       originWhitelist={['*']}
-      source={{ html }}
+      source={{ html, baseUrl: 'https://splitwaisito-a5879.web.app/' }}
       scrollEnabled={false}
       onMessage={(event) => {
         const coords = leerCoordenadas(event.nativeEvent.data)

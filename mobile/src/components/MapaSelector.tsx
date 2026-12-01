@@ -57,7 +57,7 @@ export function MapaSelector({
 
         <View className="border-t border-slate-200 p-4">
           <Text className="mb-2 text-xs text-text-muted">
-            Tocá en el mapa para marcar el punto. Fuente: © OpenStreetMap, © CARTO.
+            Tocá en el mapa para marcar el punto. Fuente: © OpenStreetMap.
           </Text>
           {seleccion ? (
             <Text className="mb-3 text-sm font-semibold text-primary-dark">

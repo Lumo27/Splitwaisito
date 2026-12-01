@@ -177,8 +177,8 @@ const textosEn: Record<string, string> = {
   'Restaurando tu sesión...': 'Restoring your session...',
   'Cargando': 'Loading',
   'Punto en mapa': 'Map point',
-  'Tocá en el mapa para marcar el punto. Fuente: © OpenStreetMap, © CARTO.':
-    'Tap the map to mark a point. Map data: © OpenStreetMap, © CARTO.',
+  'Tocá en el mapa para marcar el punto. Fuente: © OpenStreetMap.':
+    'Tap the map to mark a point. Map data: © OpenStreetMap.',
   'Ya podés seguir usando Junti. Esta ayuda queda disponible cuando la necesites.':
     'You can keep using Junti. This help will be here whenever you need it.',
   '¡Tutorial finalizado!': 'Tutorial complete!',
@@ -235,7 +235,7 @@ const textosEn: Record<string, string> = {
   'Controles': 'Controls',
   'Categoría': 'Category',
   'Gastos y saldos en un solo lugar': 'Expenses and balances in one place',
-  'Fuente: © OpenStreetMap, © CARTO.': 'Map data: © OpenStreetMap, © CARTO.',
+  'Fuente: © OpenStreetMap.': 'Map data: © OpenStreetMap.',
   'Alias copiado.': 'Alias copied.',
   'No pudimos abrir WhatsApp. Verificá que esté instalado.':
     'Could not open WhatsApp. Check that it is installed.',
@@ -851,7 +851,7 @@ const textosPt: Record<string, string> = {
     'Não foi possível copiar o e-mail. Você pode tentar novamente.',
   'Crear un grupo': 'Criar um grupo',
   'Punto en mapa': 'Ponto no mapa',
-  'Tocá en el mapa para marcar el punto. Fuente: © OpenStreetMap, © CARTO.':
+  'Tocá en el mapa para marcar el punto. Fuente: © OpenStreetMap.':
     'Toque no mapa para marcar o local. Mapa: © OpenStreetMap, © CARTO.',
   'Ya podés seguir usando Junti. Esta ayuda queda disponible cuando la necesites.':
     'Você pode continuar usando o Junti. A ajuda estará disponível quando precisar.',
@@ -1216,8 +1216,8 @@ const textosPt: Record<string, string> = {
     'E-mail copiado.',
   'Controles':
     'Controles',
-  'Fuente: © OpenStreetMap, © CARTO.':
-    'Dados do mapa: © OpenStreetMap, © CARTO.',
+  'Fuente: © OpenStreetMap.':
+    'Dados do mapa: © OpenStreetMap.',
   'Nombre':
     'Nome',
   'Aceptar':
