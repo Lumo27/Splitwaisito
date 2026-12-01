@@ -157,7 +157,7 @@ export function SaldarDeudaScreen() {
     }
   }
   async function compartirPorWhatsApp() {
-    if (!deuda || !puedeProgramarRecordatorio) return
+    if (!deuda) return
     const montoTexto = formatearMoneda(deuda.monto, moneda)
     const grupoNombre = grupo?.nombre ?? 'el grupo'
     const destinatarioNombre = acreedor?.nombre ?? 'compañero'

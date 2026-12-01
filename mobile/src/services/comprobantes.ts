@@ -10,7 +10,7 @@ import { app } from './firebase'
 // Firebase AI Logic con la Gemini Developer API: funciona en el plan Spark
 // (gratis) y la clave no queda dentro de la app. Hay que habilitarlo una vez
 // en la consola de Firebase (Build > AI Logic).
-const MODELO = 'gemini-2.5-flash'
+const MODELO = 'gemini-3.5-flash-lite'
 
 const esquema = Schema.object({
   properties: {

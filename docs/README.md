@@ -12,7 +12,6 @@ Todo lo que armamos antes de escribir código: la idea, el diseño y cómo labur
 
 - **Proyecto Integrador Aplicaciones Móviles (1).pdf** — la consigna del trabajo práctico.
 - **junti-wireframes.pdf** — las pantallas del MVP (login, grupos, detalle de grupo, cargar gasto, saldar deuda, perfil, agregar amigos y crear grupo), con la paleta y el diseño final.
-- **boton-transferir-prototipo.html** — prototipo del botón de transferencia (saldar deuda).
 - El backlog con estado en vivo está en el tablero de Trello del equipo.
 - **guia-flujo-trabajo.pdf** — cómo es el flujo de trabajo con Git/GitHub paso a paso (rama, commits, PR, review, merge), pensada para quien nunca usó ramas ni Pull Requests.
 - **ficha-tecnica-junti.pdf** — el documento formal del proyecto: concepto, alcance del MVP, justificación de las categorías de gasto, stack técnico, arquitectura, mecanismo de pago y proceso de creación con IA. Es lo que se muestra si el docente pide el detalle completo.
